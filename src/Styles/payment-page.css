@@ -1,0 +1,27 @@
+.payments{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+
+.payment{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.payment h5 {
+  margin: 0;
+}
+
+.payment p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: gray;
+}
+.payment-right{
+    border: none;
+}

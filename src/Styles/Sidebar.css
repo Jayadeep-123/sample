@@ -1,0 +1,11 @@
+.sidebar {
+  height: 91vh;
+  background-color: red;
+  width: 5vw;
+  transition: width 0.4s ease; 
+  overflow: hidden; 
+}
+
+.sidebar:hover {
+  width: 15vw; 
+}

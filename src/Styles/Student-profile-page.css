@@ -1,0 +1,61 @@
+.studentProfile {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-info h5 {
+  margin: 0;
+}
+
+.profile-info p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: gray;
+}
+
+.class-tabs{
+    
+  border: 1px solid #ddd;       
+  border-radius: 30px;           
+  padding: 4px;                  
+  background-color: white;       
+  display: flex;
+  align-items: center;
+}
+.class-tabs ul {
+  display: flex;
+  gap: 8px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+
+}
+
+.tab-btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 20px;
+  background-color: #f1f1f1;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.tab-btn.active {
+  background-color: #3425ff;
+  color: white;
+  font-weight: bold;
+}
+
+.tab-btn:hover {
+  background-color: #e0e0e0;
+}

@@ -1,0 +1,19 @@
+.mainScreen{
+    background-color: rgb(244, 244, 250);
+    height:91vh;
+    width:95vw;
+    padding: 10px;
+}
+.innerScreen{
+    display: flex;
+    width:100%;
+    gap:20px;
+    height:460px;
+    padding-top: 10px;
+    justify-content: space-between;
+
+}
+.innerScreen1{
+    flex-direction: column;
+    width: 80%;
+}
